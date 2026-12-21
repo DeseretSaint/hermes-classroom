@@ -149,7 +149,7 @@ class ReviewLabelSurfacesTest(PackFlowCase):
                         {
                             "pack_id": manifest["pack_id"],
                             "content_hash": content_hash or manifest["content_hash"],
-                            "reviewed_by": "Keaton Brumley",
+                            "reviewed_by": "DeseretSaint",
                             "reviewed_at": "2026-11-12",
                         }
                     ]
