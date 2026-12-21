@@ -1,5 +1,8 @@
 # Coursebook
 
+
+> **Work in progress.** This is an early build, not a finished product — the core flow works end to end and the edges are still being finished.
+
 **Coursebook, learn anything.** A Hermes Desktop learning workspace where a course is researched,
 sequenced and governed, not a chat window with a topic in it.
 
