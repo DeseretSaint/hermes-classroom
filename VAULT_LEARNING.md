@@ -223,8 +223,8 @@ Harness application:
 
 ### Personal configuration, not universal policy
 
-`Hermes Memory Mirror.md` line 13 states: all Japanese text must include romaji because Keaton
-is L0 JP. Therefore Keaton's personal Japanese classroom defaults to:
+`Hermes Memory Mirror.md` line 13 states: all Japanese text must include romaji because the owner
+is L0 JP. Therefore the owner's personal Japanese classroom defaults to:
 
 - Japanese text + romaji + English meaning at beginner level;
 - furigana where useful, with the ability to hide it for cold retrieval;
