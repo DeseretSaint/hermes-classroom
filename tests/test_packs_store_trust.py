@@ -99,7 +99,7 @@ class StoreOwnedReviewTests(KernelCase):
                 {
                     "pack_id": PACK_ID,
                     "content_hash": self.manifest["content_hash"],
-                    "reviewed_by": "Keaton Brumley",
+                    "reviewed_by": "DeseretSaint",
                     "reviewed_at": "2026-11-12",
                 }
             ]
@@ -114,7 +114,7 @@ class StoreOwnedReviewTests(KernelCase):
                 {
                     "pack_id": PACK_ID,
                     "content_hash": "sha256:" + "0" * 64,
-                    "reviewed_by": "Keaton Brumley",
+                    "reviewed_by": "DeseretSaint",
                     "reviewed_at": "2026-11-12",
                 }
             ]
@@ -136,7 +136,7 @@ class StoreOwnedReviewTests(KernelCase):
                     {
                         "pack_id": PACK_ID,
                         "content_hash": self.manifest["content_hash"],
-                        "reviewed_by": "Keaton Brumley",
+                        "reviewed_by": "DeseretSaint",
                         "reviewed_at": "2026-11-12",
                     }
                 ]
