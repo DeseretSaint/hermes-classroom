@@ -158,7 +158,7 @@ def main() -> int:
         run(["git", "checkout", "-q", BRANCH], fork)
         run(["git", "pull", "-q", "--ff-only", "origin", BRANCH], fork)
         set_pin(fork, d["head"])
-        run(["git", "-c", "user.name=DeseretSaint", "-c", "user.email=deseretsaint@gmail.com",
+        run(["git", "-c", "user.name=DeseretSaint", "-c", "user.email=hello@deseretmarketing.com",
              "commit", "-q", "-am", f"catalog: pin coursebook to {d['head'][:8]} (follow master)"], fork)
         if not gate_ok(fork):
             run(["git", "reset", "-q", "--hard", "HEAD~1"], fork)
@@ -180,7 +180,7 @@ def main() -> int:
         run(["git", "checkout", prev, "--", ENTRY_REL], fork)
         print("upstream/main has no entry (the PR was closed, not merged); carrying the entry over")
     set_pin(fork, d["head"])
-    run(["git", "-c", "user.name=DeseretSaint", "-c", "user.email=deseretsaint@gmail.com",
+    run(["git", "-c", "user.name=DeseretSaint", "-c", "user.email=hello@deseretmarketing.com",
          "commit", "-q", "-am", f"catalog: pin coursebook to {d['head'][:8]}"], fork)
     if not gate_ok(fork):
         print("gate failed; branch left in place for inspection, nothing pushed")
